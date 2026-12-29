@@ -3,6 +3,6 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/night-tall.svg">
   <source media="(max-width: 600px)" srcset="assets/day-tall.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/night-wide.svg">
-  <img src="assets/day-wide.svg" width="100%" alt="astersnake in the last year: 36,221 contributions, 3,130 in the last 7 days, 16 today. Streak of 365 days. Record of 925 on 15 November 2026.">
+  <img src="assets/day-wide.svg" width="100%" alt="astersnake in the last year: 36,461 contributions, 3,370 in the last 7 days, 171 today. Streak of 365 days. Record of 925 on 15 November 2026.">
 </picture>
 <!-- retro:end -->
